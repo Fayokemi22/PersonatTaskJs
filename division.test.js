@@ -23,8 +23,8 @@ test("subtract  2 from 6", () =>{
 
 })
 
-test("average of a,b", ()=>{
-expect(average(6,2).toBe(4));
+test("average of 2 and  6", ()=>{
+expect(average(6,2)).toBe(4);
 
 })
 
