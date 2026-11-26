@@ -1,4 +1,7 @@
-const divide = require("./division");
+// const divide = require("./division");
+// const multiply = require("./division");
+
+const { divide, multiply, substract } = require("./division");
 
 test("divides 6 by 2", () => {
   expect(divide(6, 2)).toBe(3);
@@ -7,3 +10,16 @@ test("divides 6 by 2", () => {
 test("throws on divide by zero", () => {
   expect(() => divide(6, 0)).toThrow("Cannot divide by zero");
 });
+
+
+
+test("multiply 6 by 2", ()=>{
+expect(multiply(6,2)).toBe(12);
+
+});
+
+test("subtract  2 from 6", () =>{
+  expect(substract(6,2)).toBe (4);
+
+
+})
