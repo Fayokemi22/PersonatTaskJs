@@ -1,7 +1,7 @@
 // const divide = require("./division");
 // const multiply = require("./division");
 
-const { divide, multiply, substract } = require("./division");
+const { divide, multiply, substract, average } = require("./division");
 
 test("divides 6 by 2", () => {
   expect(divide(6, 2)).toBe(3);
@@ -21,5 +21,10 @@ expect(multiply(6,2)).toBe(12);
 test("subtract  2 from 6", () =>{
   expect(substract(6,2)).toBe (4);
 
+})
+
+test("average of a,b", ()=>{
+expect(average(6,2).toBe(4));
 
 })
+

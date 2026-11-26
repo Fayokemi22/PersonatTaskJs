@@ -11,5 +11,8 @@ function multiply(a,b){
 function substract(a,b){
   return a - b ;
 }
+function average(a,b){
+  return (a +b)/2
+}
 
-module.exports = { divide, multiply , substract};
+module.exports = { divide, multiply , substract, average};
