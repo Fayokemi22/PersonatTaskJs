@@ -1,0 +1,18 @@
+body{
+    background-color: navy;
+    color: #b04747;
+
+}
+section{
+      padding: 20px;
+    margin: 15px;
+}
+
+.intro{
+    color: #7b3c3c;
+}
+
+    p {
+    font-size: 20px;
+}
+
