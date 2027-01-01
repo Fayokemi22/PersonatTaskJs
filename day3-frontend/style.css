@@ -4,9 +4,9 @@ body{
 
 }
 section{
-      padding: 20px;
-    margin: 15px;
-       border: 2px solid white;
+      padding: 50px;
+    margin: 60px;
+       border: 2px solid rgb(233, 111, 111);
 }
 
 .intro{

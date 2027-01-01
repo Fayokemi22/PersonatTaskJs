@@ -1,0 +1,17 @@
+body {
+    background-color: lightgrey;
+}
+
+.box {
+    display: inline-block;
+    background-color: blue;
+    width: 100px;
+    height: 50px;
+    padding: 10px;
+    
+}
+
+button {
+    display: inline-block;
+    width: 100px;
+}
