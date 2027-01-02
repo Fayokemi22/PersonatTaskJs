@@ -1,0 +1,39 @@
+
+body {
+    background-color: rgb(224, 198, 198);
+}
+
+.container {
+    position: relative;
+    width: 300px;
+    height: 200px;
+    border: 2px solid black;
+}
+
+.box-one {
+    position: relative;
+    top: 20px;
+    left: 10px;
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+
+}
+
+.box-two {
+    position: absolute;
+    top: 20px;
+    right: 10px;
+    width: 100px;
+    height: 100px;
+    background-color: rgb(85, 85, 195);
+}
+
+.box-three {
+    position: fixed ;
+    bottom: 20px;
+    right: 20px;
+    width: 100px;
+    height: 100px;
+    background-color: rgb(100, 39, 126);
+}
